@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tema de tu Página</title>
+  <style>
+    /* Estilos generales */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    /* Encabezado y menú */
+    header {
+      background-color: #333;
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+    }
+    /* Menú */
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      background: rgba(0,0,0,0.7);
+    }
+    nav ul li {
+      margin: 0 10px;
+    }
+    nav ul li a {
+      position: relative;
+      display: block;
+      padding: 14px 20px;
+      color: #fff;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    nav ul li a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 8px;
+      width: 0;
+      height: 2px;
+      background: #00e6e6;
+      transition: width 0.3s;
+    }
+    nav ul li a:hover {
+      color: #00e6e6;
+    }
+    nav ul li a:hover::after {
+      width: 100%;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      background-color: #444;
+    }
+
+    nav ul li {
+      margin: 0;
+    }
+
+    nav ul li a {
+      display: block;
+      padding: 14px 20px;
+      color: white;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      background-color: #666;
+    }
+
+    /* Contenido principal */
+    .contenido {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1, h2 {
+      color: #333;
+    }
+
+    /* Pie de página */
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Título de la Página</h1>
+    <p>Subtítulo o eslogan</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="ivestigaciooooon.html">Inicio</a></li>
+      <li><a href="acerca.html">Planteamiento del problema</a></li>
+      <li><a href="servicios.html">Justificacion</a></li>
+      <li><a href="contacto.html">antecedentes</a></li>
+      <li><a href="otra%20cosa.html">Objetivos</a></li>
+      <li><a href="metodologia.html">Metodologia</a></li>
+    </ul>
+  </nav>
+
+  <div class="contenido">
+    <h2 id="inicio">Inicio</h2>
+    <p>Aquí va el texto sobre tu tema. Puedes reemplazarlo por el contenido que quieras.</p>
+
+    <h2 id="Justificación">Justificación</h2>
+    <p>EJEMPLOOOOO</p>
+
+    <h2 id="Resumen">Resumen</h2>
+    <p>Lista o explica los servicios, beneficios o características de tu tema.</p>
+
+    <h2 id="Producto">Producto</h2>
+    <p>Coloca aquí la información de contacto o formulario.</p>
+  </div>
+
+  <footer>
+    <p>©️ 2025 Tu Nombre o Instición</p>
+  </footer>
+</body>
+</html>
